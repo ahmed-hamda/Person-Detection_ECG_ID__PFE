@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+env/
+venv/
+.venv/
+build/
+dist/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints
+
+# Byte-compiled / cached
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+ENV/
+
+# VSCode
+.vscode/
+
+# macOS
+.DS_Store
+
+# TensorFlow / Keras weights and large data
+*.h5
+*.weights.h5
+trained_model_weights.weights.h5
+uploaded_file.csv
+*.pkl
+
+# Node
+node_modules/
+dashboardpfe/node_modules/
+build/
+
+# Environment variables
+.env
+
+
+.git_backup/
